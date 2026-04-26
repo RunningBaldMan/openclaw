@@ -1,0 +1,74 @@
+{
+  "2497f499b3a6e9e09a9264714034fedac34421c05be292705f1d42ed044bd75e": {
+    "deviceId": "2497f499b3a6e9e09a9264714034fedac34421c05be292705f1d42ed044bd75e",
+    "publicKey": "bsGJBUjSmFy1kni8MGWBL3Al041F7WRDEYtj8uOHQj8",
+    "platform": "win32",
+    "clientId": "gateway-client",
+    "clientMode": "backend",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.read"
+    ],
+    "approvedScopes": [
+      "operator.read"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "1EzxNp5F2MiOpfnFp_lyUa6_zpF6VKil4LjsVHzDzG0",
+        "role": "operator",
+        "scopes": [
+          "operator.read"
+        ],
+        "createdAtMs": 1777193674685
+      }
+    },
+    "createdAtMs": 1777193674684,
+    "approvedAtMs": 1777193674684,
+    "displayName": "gateway:health"
+  },
+  "52253aa26a979631eee89779bc37af8c676bbb7b26ffadf3fef4945a0f1f0d56": {
+    "deviceId": "52253aa26a979631eee89779bc37af8c676bbb7b26ffadf3fef4945a0f1f0d56",
+    "publicKey": "4aDjiXvDKucNCLvyKsAo-dIJkmnKh5ZpsiP0FBwFMxQ",
+    "platform": "Win32",
+    "clientId": "openclaw-control-ui",
+    "clientMode": "webchat",
+    "role": "operator",
+    "roles": [
+      "operator"
+    ],
+    "scopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "approvedScopes": [
+      "operator.admin",
+      "operator.read",
+      "operator.write",
+      "operator.approvals",
+      "operator.pairing"
+    ],
+    "tokens": {
+      "operator": {
+        "token": "rqOzBoh6kfiQCdoCA-r9pivgqhHGFaRWSxOkgPo-sJc",
+        "role": "operator",
+        "scopes": [
+          "operator.admin",
+          "operator.approvals",
+          "operator.pairing",
+          "operator.read",
+          "operator.write"
+        ],
+        "createdAtMs": 1777207149802,
+        "lastUsedAtMs": 1777212807064
+      }
+    },
+    "createdAtMs": 1777207149801,
+    "approvedAtMs": 1777207149801
+  }
+}

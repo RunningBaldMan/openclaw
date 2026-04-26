@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "lastGood": {
+    "google": "google:default"
+  },
+  "usageStats": {
+    "google:default": {
+      "errorCount": 1,
+      "cooldownUntil": 1777210713774,
+      "cooldownReason": "rate_limit",
+      "cooldownModel": "gemini-3.1-pro-preview",
+      "failureCounts": {
+        "rate_limit": 1
+      },
+      "lastUsed": 1777205957767,
+      "lastFailureAt": 1777210683774
+    }
+  }
+}
